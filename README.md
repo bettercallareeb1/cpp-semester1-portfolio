@@ -74,6 +74,28 @@ g++ secret_message_tool.cpp -o secret_message_tool
 ./secret_message_tool
 ```
 
+## Extra example codes
+
+I also collected small lab manual example programs in the [`extras/`](extras/) folder (basic output, variables, `setw`, `if/else`, `continue`, `do-while`, `switch`, structures, functions, arrays, pointers, and file handling).
+
+| File | Topic |
+|------|-------|
+| [01_basic_hello.cpp](extras/01_basic_hello.cpp) | Basic `cout` output |
+| [02_variables_and_datatypes.cpp](extras/02_variables_and_datatypes.cpp) | Variables and simple arithmetic |
+| [03_escape_sequences.cpp](extras/03_escape_sequences.cpp) | Escape sequences (`\n`, `\t`) |
+| [04_setw_formatting.cpp](extras/04_setw_formatting.cpp) | Output formatting with `setw` |
+| [05_if_greater_than_100.cpp](extras/05_if_greater_than_100.cpp) | Simple `if` condition |
+| [06_if_else_positive_negative.cpp](extras/06_if_else_positive_negative.cpp) | `if / else` (positive, negative, zero) |
+| [07_continue_skip_number.cpp](extras/07_continue_skip_number.cpp) | `continue` in a loop |
+| [08_do_while_one_to_ten.cpp](extras/08_do_while_one_to_ten.cpp) | `do-while` loop |
+| [09_switch_turntable_speed.cpp](extras/09_switch_turntable_speed.cpp) | `switch` statement |
+| [10_structure_part.cpp](extras/10_structure_part.cpp) | Structure example |
+| [11_function_starline.cpp](extras/11_function_starline.cpp) | Function example (`starline`) |
+| [12_array_sum.cpp](extras/12_array_sum.cpp) | Array input and sum |
+| [13_pointer_address.cpp](extras/13_pointer_address.cpp) | Pointer/address example |
+| [14_file_write_and_read.cpp](extras/14_file_write_and_read.cpp) | File handling (write and read) |
+| [15_2d_array_display.cpp](extras/15_2d_array_display.cpp) | 2D array (display elements) |
+
 ## Notes
 
 - Programs 06 and 07 ask for a password on start. You can find the password in the `login()` function near the top of each file.
