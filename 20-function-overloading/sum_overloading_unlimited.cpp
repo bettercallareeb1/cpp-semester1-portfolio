@@ -13,7 +13,7 @@ int main() {
     char type, more;
     int count = 1;
 
-    cout << "Enter type (I for integer, D for double): ";
+    cout << "Enter type (I for integer, F for float): ";
     cin >> type;
 
     if (type == 'I' || type == 'i') {
@@ -27,7 +27,7 @@ int main() {
             cin >> more;
         } while (more == 'y' || more == 'Y');
         cout << "Total sum = " << total << endl;
-    } else if (type == 'D' || type == 'd') {
+    } else if (type == 'F' || type == 'f') {
         float value, total = 0;
         do {
             cout << "Enter number " << count << ": ";
